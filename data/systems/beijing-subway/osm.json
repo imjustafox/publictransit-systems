@@ -4741,15 +4741,6 @@
           "accessibility": []
         },
         {
-          "id": "osm-node-4403560124",
-          "name": "F（錯誤）",
-          "coordinates": {
-            "lat": 40.0009946,
-            "lng": 116.3840325
-          },
-          "accessibility": []
-        },
-        {
           "id": "osm-node-4403560125",
           "name": "H口",
           "coordinates": {
