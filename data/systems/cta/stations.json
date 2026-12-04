@@ -18,8 +18,8 @@
           "id": "osm-node-2074799361",
           "name": "Entrance",
           "coordinates": {
-            "lat": 41.8707526,
-            "lng": -87.7744429
+            "lat": 41.8707536,
+            "lng": -87.7744428
           },
           "accessibility": [],
           "wheelchair": false
@@ -72,13 +72,24 @@
           "wheelchair": true
         },
         {
-          "id": "osm-node-7706503949",
+          "id": "osm-node-13834688441",
           "name": "Entrance",
           "coordinates": {
-            "lat": 41.8868553,
-            "lng": -87.8033714
+            "lat": 41.8868297,
+            "lng": -87.8034302
           },
-          "accessibility": []
+          "accessibility": [],
+          "wheelchair": true
+        },
+        {
+          "id": "osm-node-7706503950",
+          "name": "Entrance",
+          "coordinates": {
+            "lat": 41.8871012,
+            "lng": -87.8034454
+          },
+          "accessibility": [],
+          "wheelchair": true
         }
       ],
       "description": "Harlem/Lake is the western terminus of the Green Line in Oak Park."
@@ -594,10 +605,30 @@
           "id": "osm-node-13520313550",
           "name": "Entrance",
           "coordinates": {
-            "lat": 41.8019818,
-            "lng": -87.6185227
+            "lat": 41.8019723,
+            "lng": -87.6185222
           },
           "accessibility": [],
+          "wheelchair": true
+        },
+        {
+          "id": "osm-node-14158361592",
+          "name": "Elevator",
+          "coordinates": {
+            "lat": 41.801961,
+            "lng": -87.6184078
+          },
+          "accessibility": ["elevator"],
+          "wheelchair": true
+        },
+        {
+          "id": "osm-node-14158361595",
+          "name": "Elevator",
+          "coordinates": {
+            "lat": 41.8020365,
+            "lng": -87.6186128
+          },
+          "accessibility": ["elevator"],
           "wheelchair": true
         }
       ],
@@ -691,7 +722,8 @@
             "lat": 41.8538647,
             "lng": -87.7245602
           },
-          "accessibility": ["elevator"]
+          "accessibility": ["elevator"],
+          "wheelchair": true
         },
         {
           "id": "osm-node-9782295462",
@@ -1204,7 +1236,8 @@
             "lat": 41.8874304,
             "lng": -87.7654014
           },
-          "accessibility": ["elevator"]
+          "accessibility": ["elevator"],
+          "wheelchair": true
         }
       ],
       "description": "Central is a station on the Green Line in the Austin neighborhood."
@@ -1264,10 +1297,30 @@
           "id": "osm-node-13520432403",
           "name": "Entrance",
           "coordinates": {
-            "lat": 41.8218289,
-            "lng": -87.6213641
+            "lat": 41.821828,
+            "lng": -87.6213717
           },
           "accessibility": [],
+          "wheelchair": true
+        },
+        {
+          "id": "osm-node-14132272580",
+          "name": "Elevator",
+          "coordinates": {
+            "lat": 41.8217776,
+            "lng": -87.6211841
+          },
+          "accessibility": ["elevator"],
+          "wheelchair": true
+        },
+        {
+          "id": "osm-node-14132272581",
+          "name": "Elevator",
+          "coordinates": {
+            "lat": 41.8218887,
+            "lng": -87.6211869
+          },
+          "accessibility": ["elevator"],
           "wheelchair": true
         }
       ],
@@ -1824,6 +1877,18 @@
       "features": ["wheelchair-accessible"],
       "osmId": "node/2080123172",
       "wikidata": "Q2972269",
+      "entrances": [
+        {
+          "id": "osm-node-14071135229",
+          "name": "Entrance",
+          "coordinates": {
+            "lat": 41.8519296,
+            "lng": -87.7444271
+          },
+          "accessibility": [],
+          "wheelchair": true
+        }
+      ],
       "description": "Cicero is a station on the Pink Line in the Cicero neighborhood."
     },
     {
@@ -1901,8 +1966,8 @@
           "id": "osm-node-13507685083",
           "name": "Entrance",
           "coordinates": {
-            "lat": 41.8542092,
-            "lng": -87.6953897
+            "lat": 41.8542217,
+            "lng": -87.6953963
           },
           "accessibility": [],
           "wheelchair": true
@@ -1911,8 +1976,8 @@
           "id": "osm-node-13507685084",
           "name": "Entrance",
           "coordinates": {
-            "lat": 41.854258,
-            "lng": -87.6953908
+            "lat": 41.8542616,
+            "lng": -87.6953976
           },
           "accessibility": [],
           "wheelchair": true
@@ -1921,11 +1986,21 @@
           "id": "osm-node-13507685087",
           "name": "Entrance",
           "coordinates": {
-            "lat": 41.8542853,
-            "lng": -87.6956598
+            "lat": 41.8542936,
+            "lng": -87.6956797
           },
           "accessibility": [],
           "wheelchair": false
+        },
+        {
+          "id": "osm-node-13984306053",
+          "name": "Elevator",
+          "coordinates": {
+            "lat": 41.8543024,
+            "lng": -87.6953074
+          },
+          "accessibility": ["elevator"],
+          "wheelchair": true
         }
       ],
       "description": "California is a station on the Pink Line in the Brighton Park neighborhood."
@@ -2127,6 +2202,16 @@
       "wikidata": "Q3416226",
       "entrances": [
         {
+          "id": "osm-node-14259052349",
+          "name": "Entrance",
+          "coordinates": {
+            "lat": 41.875857,
+            "lng": -87.6617261
+          },
+          "accessibility": [],
+          "wheelchair": true
+        },
+        {
           "id": "osm-node-2051982650",
           "name": "Entrance",
           "coordinates": {
@@ -2180,7 +2265,8 @@
             "lat": 41.8865712,
             "lng": -87.7451209
           },
-          "accessibility": ["elevator"]
+          "accessibility": ["elevator"],
+          "wheelchair": true
         },
         {
           "id": "osm-node-13694142016",
@@ -2189,7 +2275,8 @@
             "lat": 41.8869767,
             "lng": -87.7452201
           },
-          "accessibility": ["elevator"]
+          "accessibility": ["elevator"],
+          "wheelchair": true
         }
       ],
       "description": "Cicero is a station on the Green Line in the Austin neighborhood."
@@ -2259,10 +2346,50 @@
           "id": "osm-node-13520159132",
           "name": "Entrance",
           "coordinates": {
-            "lat": 41.7948933,
-            "lng": -87.6183403
+            "lat": 41.7949068,
+            "lng": -87.6183397
           },
           "accessibility": [],
+          "wheelchair": true
+        },
+        {
+          "id": "osm-node-14197737940",
+          "name": "Entrance",
+          "coordinates": {
+            "lat": 41.7949268,
+            "lng": -87.6184075
+          },
+          "accessibility": [],
+          "wheelchair": true
+        },
+        {
+          "id": "osm-node-14197737941",
+          "name": "Entrance",
+          "coordinates": {
+            "lat": 41.7949287,
+            "lng": -87.6182728
+          },
+          "accessibility": [],
+          "wheelchair": true
+        },
+        {
+          "id": "osm-node-14197737954",
+          "name": "Elevator",
+          "coordinates": {
+            "lat": 41.7949909,
+            "lng": -87.6184377
+          },
+          "accessibility": ["elevator"],
+          "wheelchair": true
+        },
+        {
+          "id": "osm-node-14197737955",
+          "name": "Elevator",
+          "coordinates": {
+            "lat": 41.7949932,
+            "lng": -87.6182469
+          },
+          "accessibility": ["elevator"],
           "wheelchair": true
         }
       ],
@@ -2513,7 +2640,7 @@
           "name": "Elevator",
           "coordinates": {
             "lat": 41.878615,
-            "lng": -87.6276867
+            "lng": -87.6276861
           },
           "accessibility": ["elevator"],
           "wheelchair": true
@@ -2732,6 +2859,28 @@
       "features": ["wheelchair-accessible"],
       "osmId": "node/7758311744",
       "wikidata": "Q3199118",
+      "entrances": [
+        {
+          "id": "osm-node-7965508560",
+          "name": "Entrance",
+          "coordinates": {
+            "lat": 41.8537717,
+            "lng": -87.7322977
+          },
+          "accessibility": [],
+          "wheelchair": false
+        },
+        {
+          "id": "osm-node-9782295453",
+          "name": "Entrance",
+          "coordinates": {
+            "lat": 41.853732,
+            "lng": -87.7344371
+          },
+          "accessibility": [],
+          "wheelchair": true
+        }
+      ],
       "description": "Kostner is a station on the Pink Line in the South Lawndale neighborhood."
     },
     {
@@ -2781,6 +2930,16 @@
           "coordinates": {
             "lat": 41.9037652,
             "lng": -87.6327226
+          },
+          "accessibility": ["elevator"],
+          "wheelchair": true
+        },
+        {
+          "id": "osm-node-14086219812",
+          "name": "Elevator",
+          "coordinates": {
+            "lat": 41.9038862,
+            "lng": -87.6326936
           },
           "accessibility": ["elevator"],
           "wheelchair": true
@@ -3096,16 +3255,6 @@
           "wheelchair": false
         },
         {
-          "id": "osm-node-2445152689",
-          "name": "Entrance",
-          "coordinates": {
-            "lat": 41.8874931,
-            "lng": -87.7554203
-          },
-          "accessibility": [],
-          "wheelchair": false
-        },
-        {
           "id": "osm-node-2445152693",
           "name": "Entrance",
           "coordinates": {
@@ -3192,8 +3341,8 @@
           "id": "osm-node-10302062624",
           "name": "Elevator",
           "coordinates": {
-            "lat": 41.7802707,
-            "lng": -87.606075
+            "lat": 41.7802868,
+            "lng": -87.6060775
           },
           "accessibility": ["elevator"],
           "wheelchair": true
@@ -3202,8 +3351,8 @@
           "id": "osm-node-10302062627",
           "name": "Elevator",
           "coordinates": {
-            "lat": 41.7805353,
-            "lng": -87.606092
+            "lat": 41.7805396,
+            "lng": -87.6060774
           },
           "accessibility": ["elevator"],
           "wheelchair": true
@@ -3212,7 +3361,7 @@
           "id": "osm-node-2039152474",
           "name": "Entrance",
           "coordinates": {
-            "lat": 41.7807325,
+            "lat": 41.7807347,
             "lng": -87.6060783
           },
           "accessibility": [],
@@ -3223,7 +3372,7 @@
           "name": "Entrance",
           "coordinates": {
             "lat": 41.7807347,
-            "lng": -87.6058
+            "lng": -87.605802
           },
           "accessibility": [],
           "wheelchair": false
@@ -3357,7 +3506,8 @@
             "lat": 41.8543648,
             "lng": -87.6854198
           },
-          "accessibility": ["elevator"]
+          "accessibility": ["elevator"],
+          "wheelchair": true
         },
         {
           "id": "osm-node-2404385137",
@@ -3497,44 +3647,54 @@
       "wikidata": "Q2892844",
       "entrances": [
         {
-          "id": "osm-node-13507741491",
+          "id": "osm-node-14062425410",
           "name": "Entrance",
           "coordinates": {
-            "lat": 41.854028,
-            "lng": -87.714923
+            "lat": 41.8541588,
+            "lng": -87.7152859
+          },
+          "accessibility": [],
+          "wheelchair": true
+        },
+        {
+          "id": "osm-node-14062425411",
+          "name": "Entrance",
+          "coordinates": {
+            "lat": 41.854164,
+            "lng": -87.7153962
+          },
+          "accessibility": [],
+          "wheelchair": true
+        },
+        {
+          "id": "osm-node-14062425419",
+          "name": "Entrance",
+          "coordinates": {
+            "lat": 41.8540363,
+            "lng": -87.7151977
+          },
+          "accessibility": [],
+          "wheelchair": true
+        },
+        {
+          "id": "osm-node-14062452312",
+          "name": "Elevator",
+          "coordinates": {
+            "lat": 41.8540051,
+            "lng": -87.7154715
+          },
+          "accessibility": ["elevator"],
+          "wheelchair": true
+        },
+        {
+          "id": "osm-node-14062452321",
+          "name": "Entrance",
+          "coordinates": {
+            "lat": 41.854032,
+            "lng": -87.7149315
           },
           "accessibility": [],
           "wheelchair": false
-        },
-        {
-          "id": "osm-node-13507741493",
-          "name": "Entrance",
-          "coordinates": {
-            "lat": 41.8540633,
-            "lng": -87.7151878
-          },
-          "accessibility": [],
-          "wheelchair": true
-        },
-        {
-          "id": "osm-node-13507741497",
-          "name": "Entrance",
-          "coordinates": {
-            "lat": 41.8541593,
-            "lng": -87.7152916
-          },
-          "accessibility": [],
-          "wheelchair": true
-        },
-        {
-          "id": "osm-node-13507741499",
-          "name": "Entrance",
-          "coordinates": {
-            "lat": 41.8541594,
-            "lng": -87.7153871
-          },
-          "accessibility": [],
-          "wheelchair": true
         }
       ],
       "description": "Central Park is a station on the Pink Line in the Lawndale neighborhood."
@@ -3666,6 +3826,24 @@
             "lng": -87.6387055
           },
           "accessibility": []
+        },
+        {
+          "id": "osm-node-12330631511",
+          "name": "Elevator",
+          "coordinates": {
+            "lat": 41.91049,
+            "lng": -87.6388778
+          },
+          "accessibility": ["elevator"]
+        },
+        {
+          "id": "osm-node-12330631512",
+          "name": "Elevator",
+          "coordinates": {
+            "lat": 41.9103258,
+            "lng": -87.6388751
+          },
+          "accessibility": ["elevator"]
         },
         {
           "id": "osm-node-12330631551",
@@ -4285,31 +4463,29 @@
           "id": "osm-node-13153337443",
           "name": "Entrance",
           "coordinates": {
-            "lat": 41.7790683,
-            "lng": -87.6446006
+            "lat": 41.7790757,
+            "lng": -87.6446284
           },
           "accessibility": [],
           "wheelchair": true
         },
         {
-          "id": "osm-node-6774669070",
+          "id": "osm-node-14260060867",
           "name": "Elevator",
           "coordinates": {
-            "lat": 41.7790898,
-            "lng": -87.6445636
+            "lat": 41.7790907,
+            "lng": -87.6445359
           },
-          "accessibility": ["elevator"],
-          "wheelchair": true
+          "accessibility": ["elevator"]
         },
         {
-          "id": "osm-node-6774669073",
+          "id": "osm-node-14260060870",
           "name": "Elevator",
           "coordinates": {
-            "lat": 41.7789946,
-            "lng": -87.6445587
+            "lat": 41.7789895,
+            "lng": -87.6445361
           },
-          "accessibility": ["elevator"],
-          "wheelchair": true
+          "accessibility": ["elevator"]
         }
       ],
       "description": "Halsted is a station on the Green Line in the Englewood neighborhood."
@@ -4661,7 +4837,8 @@
             "lat": 41.8712934,
             "lng": -87.6694571
           },
-          "accessibility": ["elevator"]
+          "accessibility": ["elevator"],
+          "wheelchair": true
         },
         {
           "id": "osm-node-13771187996",
@@ -4670,7 +4847,8 @@
             "lat": 41.8712914,
             "lng": -87.6696803
           },
-          "accessibility": ["elevator"]
+          "accessibility": ["elevator"],
+          "wheelchair": true
         }
       ],
       "description": "Polk is a station on the Pink Line in the Pilsen neighborhood."
@@ -4693,8 +4871,8 @@
           "id": "osm-node-13507739187",
           "name": "Entrance",
           "coordinates": {
-            "lat": 41.8541324,
-            "lng": -87.705189
+            "lat": 41.8541335,
+            "lng": -87.7051935
           },
           "accessibility": [],
           "wheelchair": false
@@ -4703,8 +4881,8 @@
           "id": "osm-node-13507739188",
           "name": "Entrance",
           "coordinates": {
-            "lat": 41.8541599,
-            "lng": -87.7054535
+            "lat": 41.854141,
+            "lng": -87.7054466
           },
           "accessibility": [],
           "wheelchair": true
@@ -4713,10 +4891,20 @@
           "id": "osm-node-13507739189",
           "name": "Entrance",
           "coordinates": {
-            "lat": 41.8541095,
-            "lng": -87.7054523
+            "lat": 41.8541096,
+            "lng": -87.7054465
           },
           "accessibility": [],
+          "wheelchair": true
+        },
+        {
+          "id": "osm-node-13988462142",
+          "name": "Elevator",
+          "coordinates": {
+            "lat": 41.8541534,
+            "lng": -87.705564
+          },
+          "accessibility": ["elevator"],
           "wheelchair": true
         }
       ],
@@ -4896,7 +5084,7 @@
           "id": "osm-node-13787670388",
           "name": "Elevator",
           "coordinates": {
-            "lat": 41.8095844,
+            "lat": 41.809584,
             "lng": -87.6189248
           },
           "accessibility": ["elevator"]
@@ -5025,21 +5213,11 @@
       "wikidata": "Q2816282",
       "entrances": [
         {
-          "id": "osm-node-10560378839",
-          "name": "35th-Bronzewille-IIT (34th Street Entrance)",
-          "coordinates": {
-            "lat": 41.8329524,
-            "lng": -87.6259128
-          },
-          "accessibility": [],
-          "wheelchair": false
-        },
-        {
           "id": "osm-node-13520443191",
           "name": "Entrance",
           "coordinates": {
-            "lat": 41.8312238,
-            "lng": -87.6258669
+            "lat": 41.8312256,
+            "lng": -87.625865
           },
           "accessibility": [],
           "wheelchair": true
@@ -5048,11 +5226,21 @@
           "id": "osm-node-13783990392",
           "name": "Elevator",
           "coordinates": {
-            "lat": 41.8313644,
-            "lng": -87.6258675
+            "lat": 41.8313795,
+            "lng": -87.6258688
           },
           "accessibility": ["elevator"],
           "wheelchair": true
+        },
+        {
+          "id": "osm-node-14120681443",
+          "name": "Entrance",
+          "coordinates": {
+            "lat": 41.8329508,
+            "lng": -87.625874
+          },
+          "accessibility": [],
+          "wheelchair": false
         }
       ],
       "description": "35th-Bronzeville-IIT is a station on the Green Line in the Bronzeville neighborhood."
@@ -5141,7 +5329,7 @@
           "id": "osm-node-10302062545",
           "name": "Elevator",
           "coordinates": {
-            "lat": 41.7801379,
+            "lat": 41.7801382,
             "lng": -87.6157742
           },
           "accessibility": ["elevator"],
@@ -5152,7 +5340,7 @@
           "name": "King Drive",
           "coordinates": {
             "lat": 41.7806022,
-            "lng": -87.615731
+            "lng": -87.6157294
           },
           "accessibility": [],
           "wheelchair": true
@@ -5161,8 +5349,8 @@
           "id": "osm-node-5839695426",
           "name": "King Drive",
           "coordinates": {
-            "lat": 41.7806049,
-            "lng": -87.6155526
+            "lat": 41.7806061,
+            "lng": -87.6155506
           },
           "accessibility": [],
           "wheelchair": false
@@ -5586,7 +5774,8 @@
             "lat": 41.8873049,
             "lng": -87.774665
           },
-          "accessibility": ["elevator"]
+          "accessibility": ["elevator"],
+          "wheelchair": true
         },
         {
           "id": "osm-node-13683367019",
@@ -5628,10 +5817,30 @@
           "id": "osm-node-13520429991",
           "name": "Entrance",
           "coordinates": {
-            "lat": 41.8167168,
-            "lng": -87.6190626
+            "lat": 41.8166906,
+            "lng": -87.6190614
           },
           "accessibility": [],
+          "wheelchair": true
+        },
+        {
+          "id": "osm-node-14133911184",
+          "name": "Elevator",
+          "coordinates": {
+            "lat": 41.8167565,
+            "lng": -87.6191468
+          },
+          "accessibility": ["elevator"],
+          "wheelchair": true
+        },
+        {
+          "id": "osm-node-14133911185",
+          "name": "Elevator",
+          "coordinates": {
+            "lat": 41.8167593,
+            "lng": -87.6189812
+          },
+          "accessibility": ["elevator"],
           "wheelchair": true
         }
       ],
@@ -6066,7 +6275,8 @@
             "lat": 41.884344,
             "lng": -87.6960669
           },
-          "accessibility": ["elevator"]
+          "accessibility": ["elevator"],
+          "wheelchair": true
         },
         {
           "id": "osm-node-13673012075",
@@ -6075,7 +6285,8 @@
             "lat": 41.8841987,
             "lng": -87.6960582
           },
-          "accessibility": ["elevator"]
+          "accessibility": ["elevator"],
+          "wheelchair": true
         },
         {
           "id": "osm-node-13709817394",
