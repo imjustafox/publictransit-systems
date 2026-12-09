@@ -93,6 +93,37 @@
       "opened": "2009-07-18"
     },
     {
+      "id": "t-line",
+      "systemId": "sound-transit",
+      "network": "link-light-rail",
+      "name": "T Line (Tacoma Link)",
+      "color": "F38B00",
+      "colorHex": "#F38B00",
+      "status": "active",
+      "stations": [
+        "tacoma-dome-t",
+        "s-25th-street",
+        "tacoma-union-station",
+        "convention-center",
+        "theater-district",
+        "old-city-hall",
+        "s-4th",
+        "stadium-district-tacoma",
+        "tacoma-general-hospital",
+        "6th-ave",
+        "hilltop-district",
+        "st-joseph"
+      ],
+      "stationCount": 12,
+      "termini": ["Tacoma Dome", "St Joseph"],
+      "topology": {
+        "type": "linear"
+      },
+      "length": 3.87,
+      "description": "The T Line (Tacoma Link) provides free streetcar service through downtown Tacoma, connecting the Tacoma Dome transit hub to St Joseph in the Hilltop neighborhood.",
+      "opened": "2003-08-22"
+    },
+    {
       "id": "2-line",
       "systemId": "sound-transit",
       "network": "link-light-rail",
@@ -136,37 +167,6 @@
       "length": 34.33,
       "description": "The 2 Line (formerly East Link) runs from Lynnwood to Downtown Redmond, sharing the downtown Seattle tunnel with the 1 Line before crossing Lake Washington on the I-90 floating bridge via the Crosslake Connection. It serves the Eastside tech corridor including Bellevue and Redmond.",
       "opened": "2024-03-30"
-    },
-    {
-      "id": "t-line",
-      "systemId": "sound-transit",
-      "network": "link-light-rail",
-      "name": "T Line (Tacoma Link)",
-      "color": "F38B00",
-      "colorHex": "#F38B00",
-      "status": "active",
-      "stations": [
-        "tacoma-dome-t",
-        "s-25th-street",
-        "tacoma-union-station",
-        "convention-center",
-        "theater-district",
-        "old-city-hall",
-        "s-4th",
-        "stadium-district-tacoma",
-        "tacoma-general-hospital",
-        "6th-ave",
-        "hilltop-district",
-        "st-joseph"
-      ],
-      "stationCount": 12,
-      "termini": ["Tacoma Dome", "St Joseph"],
-      "topology": {
-        "type": "linear"
-      },
-      "length": 3.87,
-      "description": "The T Line (Tacoma Link) provides free streetcar service through downtown Tacoma, connecting the Tacoma Dome transit hub to St Joseph in the Hilltop neighborhood.",
-      "opened": "2003-08-22"
     },
     {
       "systemId": "sound-transit",
