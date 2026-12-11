@@ -88,7 +88,7 @@
       "topology": {
         "type": "linear"
       },
-      "length": 30.13,
+      "length": 30.42,
       "description": "The Blue Line serves Fairfax County, Arlington County, and Prince George's County, passing through downtown D.C. and connecting to Reagan National Airport.",
       "opened": "1977-07-01",
       "abbreviation": "BL"
@@ -154,22 +154,22 @@
         "archives",
         "gallery-place",
         "mt-vernon-sq",
-        "shaw-howard",
-        "u-street",
-        "columbia-heights",
-        "georgia-ave-petworth",
-        "fort-totten",
-        "west-hyattsville",
-        "prince-georges-plaza",
+        "greenbelt",
         "college-park",
-        "greenbelt"
+        "prince-georges-plaza",
+        "west-hyattsville",
+        "fort-totten",
+        "georgia-ave-petworth",
+        "columbia-heights",
+        "u-street",
+        "shaw-howard"
       ],
       "stationCount": 22,
       "termini": ["Huntington", "Greenbelt"],
       "topology": {
         "type": "linear"
       },
-      "length": 22.91,
+      "length": 23.06,
       "description": "The Yellow Line is the shortest line in the system, connecting Huntington in Fairfax County to Mt Vernon Square in D.C., serving Pentagon and Reagan National Airport.",
       "opened": "1983-04-30",
       "abbreviation": "YL"
