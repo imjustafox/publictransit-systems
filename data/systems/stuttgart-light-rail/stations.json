@@ -18,7 +18,7 @@
       "id": "nuernberger-strasse",
       "systemId": "stuttgart-light-rail",
       "name": "Nürnberger Straße",
-      "lines": ["u1", "u16"],
+      "lines": ["u1"],
       "status": "active",
       "coordinates": {
         "lat": 48.80656049,
@@ -256,7 +256,7 @@
       "id": "feuerbach-bahnhof",
       "systemId": "stuttgart-light-rail",
       "name": "Feuerbach Bahnhof",
-      "lines": ["u6", "u13", "u16"],
+      "lines": ["u6", "u13"],
       "status": "active",
       "coordinates": {
         "lat": 48.8136354,
@@ -734,7 +734,7 @@
       "id": "giebel",
       "systemId": "stuttgart-light-rail",
       "name": "Giebel",
-      "lines": ["u6", "u13", "u16"],
+      "lines": ["u6", "u13"],
       "status": "active",
       "coordinates": {
         "lat": 48.80262094,
@@ -747,7 +747,7 @@
       "id": "salamanderweg",
       "systemId": "stuttgart-light-rail",
       "name": "Salamanderweg",
-      "lines": ["u6", "u13", "u16"],
+      "lines": ["u6", "u13"],
       "status": "active",
       "coordinates": {
         "lat": 48.80261672,
@@ -760,7 +760,7 @@
       "id": "bergheimer-hof",
       "systemId": "stuttgart-light-rail",
       "name": "Bergheimer Hof",
-      "lines": ["u6", "u13", "u16"],
+      "lines": ["u6", "u13"],
       "status": "active",
       "coordinates": {
         "lat": 48.80417473,
@@ -773,7 +773,7 @@
       "id": "wolfbusch",
       "systemId": "stuttgart-light-rail",
       "name": "Wolfbusch",
-      "lines": ["u6", "u13", "u16"],
+      "lines": ["u6", "u13"],
       "status": "active",
       "coordinates": {
         "lat": 48.80754301,
@@ -787,7 +787,7 @@
       "id": "rastatter-strasse",
       "systemId": "stuttgart-light-rail",
       "name": "Rastatter Straße",
-      "lines": ["u6", "u13", "u16"],
+      "lines": ["u6", "u13"],
       "status": "active",
       "coordinates": {
         "lat": 48.8101663,
@@ -814,7 +814,7 @@
       "id": "landauer-strasse",
       "systemId": "stuttgart-light-rail",
       "name": "Landauer Straße",
-      "lines": ["u6", "u13", "u16"],
+      "lines": ["u6", "u13"],
       "status": "active",
       "coordinates": {
         "lat": 48.81458337,
@@ -827,7 +827,7 @@
       "id": "feuerbach-pfostenwaeldle",
       "systemId": "stuttgart-light-rail",
       "name": "Feuerbach Pfostenwäldle",
-      "lines": ["u6", "u13", "u16"],
+      "lines": ["u6", "u13"],
       "status": "active",
       "coordinates": {
         "lat": 48.81232322,
@@ -840,7 +840,7 @@
       "id": "sportpark-feuerbach",
       "systemId": "stuttgart-light-rail",
       "name": "Sportpark Feuerbach",
-      "lines": ["u6", "u13", "u16"],
+      "lines": ["u6", "u13"],
       "status": "active",
       "coordinates": {
         "lat": 48.80973318,
@@ -853,7 +853,7 @@
       "id": "foehrich",
       "systemId": "stuttgart-light-rail",
       "name": "Föhrich",
-      "lines": ["u6", "u13", "u16"],
+      "lines": ["u6", "u13"],
       "status": "active",
       "coordinates": {
         "lat": 48.8101013,
@@ -866,7 +866,7 @@
       "id": "maybachstrasse",
       "systemId": "stuttgart-light-rail",
       "name": "Maybachstraße",
-      "lines": ["u6", "u13", "u16"],
+      "lines": ["u6", "u13"],
       "status": "active",
       "coordinates": {
         "lat": 48.81095255,
@@ -1476,7 +1476,7 @@
       "id": "wilhelma",
       "systemId": "stuttgart-light-rail",
       "name": "Wilhelma",
-      "lines": ["u13", "u14", "u16"],
+      "lines": ["u13", "u14"],
       "status": "active",
       "coordinates": {
         "lat": 48.80401236,
@@ -1615,7 +1615,7 @@
       "id": "rosensteinpark",
       "systemId": "stuttgart-light-rail",
       "name": "Rosensteinpark",
-      "lines": ["u13", "u16"],
+      "lines": ["u13"],
       "status": "active",
       "coordinates": {
         "lat": 48.80684893,
@@ -1629,7 +1629,7 @@
       "id": "glockenstrasse",
       "systemId": "stuttgart-light-rail",
       "name": "Glockenstraße (Mahle)",
-      "lines": ["u13", "u16"],
+      "lines": ["u13"],
       "status": "active",
       "coordinates": {
         "lat": 48.80807515,
@@ -1933,7 +1933,7 @@
       "id": "mercedesstrasse",
       "systemId": "stuttgart-light-rail",
       "name": "Mercedesstraße",
-      "lines": ["u1", "u2", "u11", "u13", "u16"],
+      "lines": ["u1", "u2", "u11", "u13"],
       "status": "active",
       "coordinates": {
         "lat": 48.79999556,
@@ -1947,7 +1947,7 @@
       "id": "uff-kirchhof",
       "systemId": "stuttgart-light-rail",
       "name": "Uff-Kirchhof",
-      "lines": ["u1", "u13", "u16"],
+      "lines": ["u1", "u13"],
       "status": "active",
       "coordinates": {
         "lat": 48.80499516,
@@ -2003,7 +2003,7 @@
       "id": "augsburger-platz",
       "systemId": "stuttgart-light-rail",
       "name": "Augsburger Platz",
-      "lines": ["u1", "u16"],
+      "lines": ["u1"],
       "status": "active",
       "coordinates": {
         "lat": 48.80593521,
@@ -2017,7 +2017,7 @@
       "id": "antwerpener-strasse",
       "systemId": "stuttgart-light-rail",
       "name": "Antwerpener Straße",
-      "lines": ["u1", "u16"],
+      "lines": ["u1"],
       "status": "active",
       "coordinates": {
         "lat": 48.80843153,
@@ -2098,7 +2098,7 @@
       "id": "beskidenstrasse",
       "systemId": "stuttgart-light-rail",
       "name": "Beskidenstraße",
-      "lines": ["u1", "u16"],
+      "lines": ["u1"],
       "status": "active",
       "coordinates": {
         "lat": 48.81019755,
@@ -2873,7 +2873,7 @@
       "id": "pragsattel",
       "systemId": "stuttgart-light-rail",
       "name": "Pragsattel",
-      "lines": ["u6", "u7", "u13", "u15", "u16"],
+      "lines": ["u6", "u7", "u13", "u15"],
       "status": "active",
       "coordinates": {
         "lat": 48.80944144,
@@ -3128,7 +3128,7 @@
       "id": "loewen-markt",
       "systemId": "stuttgart-light-rail",
       "name": "Löwen-Markt",
-      "lines": ["u6", "u13", "u16"],
+      "lines": ["u6", "u13"],
       "status": "active",
       "coordinates": {
         "lat": 48.81367767,
@@ -3288,7 +3288,7 @@
       "id": "wilhelm-geiger-platz",
       "systemId": "stuttgart-light-rail",
       "name": "Wilhelm-Geiger-Platz",
-      "lines": ["u6", "u13", "u16"],
+      "lines": ["u6", "u13"],
       "status": "active",
       "coordinates": {
         "lat": 48.81159068,
@@ -3402,7 +3402,7 @@
       "id": "rosensteinbruecke",
       "systemId": "stuttgart-light-rail",
       "name": "Rosensteinbrücke",
-      "lines": ["u13", "u14", "u16"],
+      "lines": ["u13", "u14"],
       "status": "active",
       "coordinates": {
         "lat": 48.80588934,
@@ -3416,7 +3416,7 @@
       "id": "loewentor",
       "systemId": "stuttgart-light-rail",
       "name": "Löwentor",
-      "lines": ["u12", "u13", "u16"],
+      "lines": ["u12", "u13"],
       "status": "active",
       "coordinates": {
         "lat": 48.80784184,
@@ -3570,7 +3570,7 @@
       "id": "bad-cannstatt-wilhelmsplatz",
       "systemId": "stuttgart-light-rail",
       "name": "Bad Cannstatt Wilhelmsplatz",
-      "lines": ["u1", "u2", "u13", "u16", "u19"],
+      "lines": ["u1", "u2", "u13", "u19"],
       "status": "active",
       "coordinates": {
         "lat": 48.8027756,
@@ -4107,7 +4107,7 @@
       "id": "hoehenstrasse",
       "systemId": "stuttgart-light-rail",
       "name": "Höhenstraße",
-      "lines": ["u1", "u16"],
+      "lines": ["u1"],
       "status": "active",
       "coordinates": {
         "lat": 48.81185095,
@@ -4121,7 +4121,7 @@
       "id": "esslinger-strasse",
       "systemId": "stuttgart-light-rail",
       "name": "Esslinger Straße",
-      "lines": ["u1", "u16"],
+      "lines": ["u1"],
       "status": "active",
       "coordinates": {
         "lat": 48.81222138,
@@ -4135,7 +4135,7 @@
       "id": "schwabenlandhalle",
       "systemId": "stuttgart-light-rail",
       "name": "Schwabenlandhalle",
-      "lines": ["u1", "u16"],
+      "lines": ["u1"],
       "status": "active",
       "coordinates": {
         "lat": 48.80880216,
@@ -4149,7 +4149,7 @@
       "id": "fellbach-lutherkirche",
       "systemId": "stuttgart-light-rail",
       "name": "Fellbach Lutherkirche",
-      "lines": ["u1", "u16"],
+      "lines": ["u1"],
       "status": "active",
       "coordinates": {
         "lat": 48.8090661,
