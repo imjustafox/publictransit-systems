@@ -2027,8 +2027,8 @@
           "id": "osm-node-263806052",
           "name": "Ruit",
           "coordinates": {
-            "lat": 48.7310826,
-            "lng": 9.2535796
+            "lat": 48.7310896,
+            "lng": 9.253568
           },
           "accessibility": ["elevator"],
           "wheelchair": true
@@ -2047,8 +2047,8 @@
           "id": "osm-node-5541970270",
           "name": "Ruit",
           "coordinates": {
-            "lat": 48.7307237,
-            "lng": 9.2542174
+            "lat": 48.730725,
+            "lng": 9.2542168
           },
           "accessibility": [],
           "wheelchair": false
@@ -2057,8 +2057,8 @@
           "id": "osm-node-5541970271",
           "name": "Ruit",
           "coordinates": {
-            "lat": 48.7312905,
-            "lng": 9.2532278
+            "lat": 48.7312901,
+            "lng": 9.253225
           },
           "accessibility": [],
           "wheelchair": false

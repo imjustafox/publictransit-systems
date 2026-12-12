@@ -30,8 +30,7 @@
             "lat": 35.6593176,
             "lng": 139.7026638
           },
-          "accessibility": [],
-          "wheelchair": false
+          "accessibility": []
         },
         {
           "id": "osm-node-1681588685",
@@ -66,15 +65,6 @@
       "osmId": "node/7786715953",
       "wikidata": "Q275433",
       "entrances": [
-        {
-          "id": "osm-node-14381618935",
-          "name": "外苑前",
-          "coordinates": {
-            "lat": 35.67064,
-            "lng": 139.71773
-          },
-          "accessibility": []
-        },
         {
           "id": "osm-node-2103833009",
           "name": "外苑前",
@@ -461,11 +451,11 @@
           "accessibility": []
         },
         {
-          "id": "osm-node-14130575859",
+          "id": "osm-node-1914777464",
           "name": "汐留口",
           "coordinates": {
-            "lat": 35.666676,
-            "lng": 139.7586351
+            "lat": 35.6666717,
+            "lng": 139.758679
           },
           "accessibility": []
         },
@@ -596,8 +586,8 @@
           "id": "osm-node-6231298512",
           "name": "新橋駅(6)",
           "coordinates": {
-            "lat": 35.6664853,
-            "lng": 139.7587392
+            "lat": 35.6664841,
+            "lng": 139.7587198
           },
           "accessibility": []
         },
@@ -627,6 +617,15 @@
           "coordinates": {
             "lat": 35.6670986,
             "lng": 139.757846
+          },
+          "accessibility": []
+        },
+        {
+          "id": "osm-node-8200337509",
+          "name": "Entrance",
+          "coordinates": {
+            "lat": 35.6672007,
+            "lng": 139.7584477
           },
           "accessibility": []
         }
@@ -670,15 +669,6 @@
           "coordinates": {
             "lat": 35.6709377,
             "lng": 139.7652096
-          },
-          "accessibility": []
-        },
-        {
-          "id": "osm-node-14381387967",
-          "name": "銀座駅",
-          "coordinates": {
-            "lat": 35.67182,
-            "lng": 139.76611
           },
           "accessibility": []
         },
@@ -913,15 +903,6 @@
       "wikidata": "Q775847",
       "entrances": [
         {
-          "id": "osm-node-14381423816",
-          "name": "B4",
-          "coordinates": {
-            "lat": 35.68145,
-            "lng": 139.77325
-          },
-          "accessibility": []
-        },
-        {
           "id": "osm-node-3789921340",
           "name": "B3",
           "coordinates": {
@@ -1014,24 +995,6 @@
       "wikidata": "Q76898",
       "features": ["accessible", "elevator"],
       "entrances": [
-        {
-          "id": "osm-node-14381600977",
-          "name": "三越前 A9",
-          "coordinates": {
-            "lat": 35.6873198,
-            "lng": 139.7735138
-          },
-          "accessibility": []
-        },
-        {
-          "id": "osm-node-14381626658",
-          "name": "三越前 A6",
-          "coordinates": {
-            "lat": 35.6865113,
-            "lng": 139.7744015
-          },
-          "accessibility": []
-        },
         {
           "id": "osm-node-2059756409",
           "name": "Entrance",
@@ -1315,22 +1278,13 @@
       "entrances": [
         {
           "id": "osm-node-11183556139",
-          "name": "Exit A5",
+          "name": "Elevator",
           "coordinates": {
             "lat": 35.7085728,
             "lng": 139.7733596
           },
           "accessibility": ["elevator"],
           "wheelchair": true
-        },
-        {
-          "id": "osm-node-14382449370",
-          "name": "上野広小路駅",
-          "coordinates": {
-            "lat": 35.70778,
-            "lng": 139.77317
-          },
-          "accessibility": []
         },
         {
           "id": "osm-node-1891228024",
@@ -1343,7 +1297,7 @@
         },
         {
           "id": "osm-node-2189509299",
-          "name": "Exit A5",
+          "name": "Entrance",
           "coordinates": {
             "lat": 35.7083887,
             "lng": 139.773302
@@ -1387,15 +1341,6 @@
       "wikidata": "Q801551",
       "features": ["elevator"],
       "entrances": [
-        {
-          "id": "osm-node-14419206699",
-          "name": "5a",
-          "coordinates": {
-            "lat": 35.7113501,
-            "lng": 139.776101
-          },
-          "accessibility": []
-        },
         {
           "id": "osm-node-3259269181",
           "name": "Elevator",
@@ -1470,7 +1415,7 @@
         },
         {
           "id": "osm-node-6204418464",
-          "name": "5b",
+          "name": "5",
           "coordinates": {
             "lat": 35.7113841,
             "lng": 139.775832
@@ -1664,7 +1609,7 @@
       "entrances": [
         {
           "id": "osm-node-12645881156",
-          "name": "Exit 3",
+          "name": "Entrance",
           "coordinates": {
             "lat": 35.7108515,
             "lng": 139.7972205
@@ -1674,7 +1619,7 @@
         },
         {
           "id": "osm-node-12645881157",
-          "name": "Exit 2",
+          "name": "Entrance",
           "coordinates": {
             "lat": 35.710702,
             "lng": 139.7971225
@@ -1711,7 +1656,7 @@
         },
         {
           "id": "osm-node-6237151017",
-          "name": "Exit 7",
+          "name": "Entrance",
           "coordinates": {
             "lat": 35.7113648,
             "lng": 139.797956
@@ -1843,24 +1788,6 @@
           "coordinates": {
             "lat": 35.7050186,
             "lng": 139.6200942
-          },
-          "accessibility": ["elevator"]
-        },
-        {
-          "id": "osm-node-14131375396",
-          "name": "Elevator",
-          "coordinates": {
-            "lat": 35.7047225,
-            "lng": 139.6206975
-          },
-          "accessibility": ["elevator"]
-        },
-        {
-          "id": "osm-node-14290850500",
-          "name": "Elevator",
-          "coordinates": {
-            "lat": 35.7041129,
-            "lng": 139.6190133
           },
           "accessibility": ["elevator"]
         },
@@ -2223,15 +2150,6 @@
       "features": ["accessible", "elevator"],
       "entrances": [
         {
-          "id": "osm-node-14367782705",
-          "name": "Elevator",
-          "coordinates": {
-            "lat": 35.6941832,
-            "lng": 139.6928548
-          },
-          "accessibility": ["elevator"]
-        },
-        {
           "id": "osm-node-2391066070",
           "name": "西新宿駅",
           "coordinates": {
@@ -2245,8 +2163,8 @@
           "id": "osm-node-2636357366",
           "name": "西新宿",
           "coordinates": {
-            "lat": 35.6941171,
-            "lng": 139.6928984
+            "lat": 35.6941202,
+            "lng": 139.6929079
           },
           "accessibility": [],
           "wheelchair": true
@@ -3182,17 +3100,8 @@
       "features": ["accessible"],
       "entrances": [
         {
-          "id": "osm-node-14381410459",
-          "name": "銀座駅",
-          "coordinates": {
-            "lat": 35.67375,
-            "lng": 139.76415
-          },
-          "accessibility": []
-        },
-        {
           "id": "osm-node-1623720441",
-          "name": "Exit C4",
+          "name": "Entrance",
           "coordinates": {
             "lat": 35.6728461,
             "lng": 139.7631893
@@ -3285,6 +3194,15 @@
           "accessibility": ["elevator"]
         },
         {
+          "id": "osm-node-12583613069",
+          "name": "Elevator",
+          "coordinates": {
+            "lat": 35.6819213,
+            "lng": 139.7649322
+          },
+          "accessibility": ["elevator"]
+        },
+        {
           "id": "osm-node-12589905543",
           "name": "Elevator",
           "coordinates": {
@@ -3308,33 +3226,6 @@
           "coordinates": {
             "lat": 35.681837,
             "lng": 139.7655267
-          },
-          "accessibility": ["elevator"]
-        },
-        {
-          "id": "osm-node-13323738096",
-          "name": "東京駅",
-          "coordinates": {
-            "lat": 35.6814958,
-            "lng": 139.7635767
-          },
-          "accessibility": []
-        },
-        {
-          "id": "osm-node-13323738099",
-          "name": "東京駅",
-          "coordinates": {
-            "lat": 35.68161,
-            "lng": 139.7636595
-          },
-          "accessibility": []
-        },
-        {
-          "id": "osm-node-14232265875",
-          "name": "Elevator",
-          "coordinates": {
-            "lat": 35.6819284,
-            "lng": 139.7649321
           },
           "accessibility": ["elevator"]
         },
@@ -3370,7 +3261,7 @@
         },
         {
           "id": "osm-node-5415072300",
-          "name": "Exit M2",
+          "name": "Entrance",
           "coordinates": {
             "lat": 35.6805954,
             "lng": 139.7646055
@@ -3435,7 +3326,7 @@
         },
         {
           "id": "osm-node-2484573651",
-          "name": "Exit A4",
+          "name": "大手町 A4",
           "coordinates": {
             "lat": 35.6867157,
             "lng": 139.7658912
@@ -3444,7 +3335,7 @@
         },
         {
           "id": "osm-node-6188921760",
-          "name": "Exit A1",
+          "name": "大手町 A1",
           "coordinates": {
             "lat": 35.6875109,
             "lng": 139.7659945
@@ -3463,7 +3354,7 @@
         },
         {
           "id": "osm-node-6548679599",
-          "name": "Exit A5",
+          "name": "大手町駅",
           "coordinates": {
             "lat": 35.6876162,
             "lng": 139.7665736
@@ -3848,7 +3739,7 @@
       "entrances": [
         {
           "id": "osm-node-5907739390",
-          "name": "Exit 2",
+          "name": "Entrance",
           "coordinates": {
             "lat": 35.7175955,
             "lng": 139.7367792
@@ -3857,7 +3748,7 @@
         },
         {
           "id": "osm-node-5907739391",
-          "name": "Exit 3",
+          "name": "Entrance",
           "coordinates": {
             "lat": 35.7173764,
             "lng": 139.7366294
@@ -3866,7 +3757,7 @@
         },
         {
           "id": "osm-node-5907739393",
-          "name": "Exit 1",
+          "name": "Entrance",
           "coordinates": {
             "lat": 35.7171275,
             "lng": 139.7369256
@@ -3882,7 +3773,7 @@
       "entrances": [
         {
           "id": "osm-node-6565723905",
-          "name": "Exit 2",
+          "name": "Entrance",
           "coordinates": {
             "lat": 35.7261033,
             "lng": 139.7297993
@@ -3891,7 +3782,7 @@
         },
         {
           "id": "osm-node-7487561983",
-          "name": "Exit 1",
+          "name": "Entrance",
           "coordinates": {
             "lat": 35.7254078,
             "lng": 139.7303772
@@ -3953,33 +3844,6 @@
           "accessibility": []
         },
         {
-          "id": "osm-node-14381429788",
-          "name": "池袋駅",
-          "coordinates": {
-            "lat": 35.73152,
-            "lng": 139.71122
-          },
-          "accessibility": []
-        },
-        {
-          "id": "osm-node-14381618933",
-          "name": "池袋駅",
-          "coordinates": {
-            "lat": 35.7309447,
-            "lng": 139.7131038
-          },
-          "accessibility": []
-        },
-        {
-          "id": "osm-node-1676902293",
-          "name": "池袋駅",
-          "coordinates": {
-            "lat": 35.7314943,
-            "lng": 139.7109169
-          },
-          "accessibility": []
-        },
-        {
           "id": "osm-node-1907526462",
           "name": "池袋9",
           "coordinates": {
@@ -4001,7 +3865,7 @@
         },
         {
           "id": "osm-node-6225233784",
-          "name": "Exit 36",
+          "name": "Entrance",
           "coordinates": {
             "lat": 35.7297378,
             "lng": 139.7120783
@@ -4010,7 +3874,7 @@
         },
         {
           "id": "osm-node-6225376401",
-          "name": "Exit 19",
+          "name": "Entrance",
           "coordinates": {
             "lat": 35.7306481,
             "lng": 139.7109063
@@ -4019,7 +3883,7 @@
         },
         {
           "id": "osm-node-6225721271",
-          "name": "Exit 37",
+          "name": "Entrance",
           "coordinates": {
             "lat": 35.7299975,
             "lng": 139.7121569
@@ -4090,15 +3954,6 @@
           "coordinates": {
             "lat": 35.7296503,
             "lng": 139.7126161
-          },
-          "accessibility": []
-        },
-        {
-          "id": "osm-node-6225800920",
-          "name": "池袋駅",
-          "coordinates": {
-            "lat": 35.7312716,
-            "lng": 139.7102165
           },
           "accessibility": []
         },
@@ -4478,7 +4333,7 @@
         },
         {
           "id": "osm-node-1312610141",
-          "name": "Exit 1C",
+          "name": "Entrance",
           "coordinates": {
             "lat": 35.6613941,
             "lng": 139.7295217
@@ -4654,15 +4509,6 @@
       "features": ["accessible", "elevator"],
       "entrances": [
         {
-          "id": "osm-node-12870936882",
-          "name": "Exit B2",
-          "coordinates": {
-            "lat": 35.6672225,
-            "lng": 139.7486523
-          },
-          "accessibility": []
-        },
-        {
           "id": "osm-node-7598269645",
           "name": "Exit B1",
           "coordinates": {
@@ -4715,15 +4561,6 @@
       "wikidata": "Q741614",
       "features": ["accessible"],
       "entrances": [
-        {
-          "id": "osm-node-14381361108",
-          "name": "霞ヶ関A10",
-          "coordinates": {
-            "lat": 35.67355,
-            "lng": 139.75105
-          },
-          "accessibility": []
-        },
         {
           "id": "osm-node-5947072650",
           "name": "霞ヶ関A8",
@@ -4805,7 +4642,7 @@
         },
         {
           "id": "osm-node-2324062522",
-          "name": "Exit A5",
+          "name": "Entrance",
           "coordinates": {
             "lat": 35.674026,
             "lng": 139.760724
@@ -4815,7 +4652,7 @@
         },
         {
           "id": "osm-node-257555456",
-          "name": "日比谷駅",
+          "name": "Entrance",
           "coordinates": {
             "lat": 35.6741076,
             "lng": 139.7610692
@@ -4888,24 +4725,6 @@
       "osmId": "node/6272010117",
       "wikidata": "Q602372",
       "entrances": [
-        {
-          "id": "osm-node-14381389975",
-          "name": "銀座駅",
-          "coordinates": {
-            "lat": 35.67205,
-            "lng": 139.76285
-          },
-          "accessibility": []
-        },
-        {
-          "id": "osm-node-14381391117",
-          "name": "銀座駅",
-          "coordinates": {
-            "lat": 35.6718994,
-            "lng": 139.7637508
-          },
-          "accessibility": []
-        },
         {
           "id": "osm-node-2018990128",
           "name": "銀座駅 (B6)",
@@ -5199,15 +5018,6 @@
       "wikidata": "Q80566",
       "entrances": [
         {
-          "id": "osm-node-14381388190",
-          "name": "茅場町駅 2番出口",
-          "coordinates": {
-            "lat": 35.67875,
-            "lng": 139.77965
-          },
-          "accessibility": []
-        },
-        {
           "id": "osm-node-5621026447",
           "name": "茅場町駅 3番出口",
           "coordinates": {
@@ -5479,8 +5289,8 @@
           "id": "osm-node-2178438708",
           "name": "岩本町",
           "coordinates": {
-            "lat": 35.6959653,
-            "lng": 139.7751242
+            "lat": 35.695967,
+            "lng": 139.775112
           },
           "accessibility": [],
           "wheelchair": false
@@ -5498,8 +5308,8 @@
           "id": "osm-node-2267015247",
           "name": "岩本町",
           "coordinates": {
-            "lat": 35.695967,
-            "lng": 139.7759702
+            "lat": 35.695928,
+            "lng": 139.775976
           },
           "accessibility": [],
           "wheelchair": false
@@ -5634,7 +5444,7 @@
         },
         {
           "id": "osm-node-7600537145",
-          "name": "Exit A8",
+          "name": "Entrance",
           "coordinates": {
             "lat": 35.7079065,
             "lng": 139.7761442
@@ -5988,8 +5798,7 @@
             "lat": 35.7329806,
             "lng": 139.7988353
           },
-          "accessibility": [],
-          "wheelchair": true
+          "accessibility": []
         }
       ]
     },
@@ -6008,7 +5817,7 @@
         },
         {
           "id": "osm-node-6440936639",
-          "name": "南口",
+          "name": "Entrance",
           "coordinates": {
             "lat": 35.7053505,
             "lng": 139.6657859
@@ -6017,7 +5826,7 @@
         },
         {
           "id": "osm-node-6440936641",
-          "name": "北口",
+          "name": "中野駅 北口",
           "coordinates": {
             "lat": 35.7061543,
             "lng": 139.665793
@@ -6116,42 +5925,6 @@
           "wheelchair": true
         },
         {
-          "id": "osm-node-14125548093",
-          "name": "Elevator",
-          "coordinates": {
-            "lat": 35.7132058,
-            "lng": 139.7037995
-          },
-          "accessibility": ["elevator"]
-        },
-        {
-          "id": "osm-node-14125553211",
-          "name": "Elevator",
-          "coordinates": {
-            "lat": 35.7134753,
-            "lng": 139.7041383
-          },
-          "accessibility": ["elevator"]
-        },
-        {
-          "id": "osm-node-14125553213",
-          "name": "Elevator",
-          "coordinates": {
-            "lat": 35.7129142,
-            "lng": 139.7040072
-          },
-          "accessibility": ["elevator"]
-        },
-        {
-          "id": "osm-node-14125553214",
-          "name": "Elevator",
-          "coordinates": {
-            "lat": 35.7127405,
-            "lng": 139.7040529
-          },
-          "accessibility": ["elevator"]
-        },
-        {
           "id": "osm-node-3021489998",
           "name": "高田馬場駅",
           "coordinates": {
@@ -6183,8 +5956,8 @@
           "id": "osm-node-6411462972",
           "name": "Exit 3",
           "coordinates": {
-            "lat": 35.7130229,
-            "lng": 139.7042401
+            "lat": 35.7130265,
+            "lng": 139.7042553
           },
           "accessibility": []
         },
@@ -6198,11 +5971,29 @@
           "accessibility": []
         },
         {
+          "id": "osm-node-6790593733",
+          "name": "Entrance",
+          "coordinates": {
+            "lat": 35.7126835,
+            "lng": 139.703573
+          },
+          "accessibility": []
+        },
+        {
           "id": "osm-node-6926423014",
           "name": "Entrance",
           "coordinates": {
             "lat": 35.7116126,
             "lng": 139.7032768
+          },
+          "accessibility": []
+        },
+        {
+          "id": "osm-node-7093341778",
+          "name": "Entrance",
+          "coordinates": {
+            "lat": 35.71272,
+            "lng": 139.7039013
           },
           "accessibility": []
         },
@@ -6215,8 +6006,7 @@
           },
           "accessibility": []
         }
-      ],
-      "features": ["elevator"]
+      ]
     },
     "waseda": {
       "osmId": "node/5408225235",
@@ -6673,7 +6463,7 @@
         },
         {
           "id": "osm-node-6474391320",
-          "name": "B12　(閉鎖)",
+          "name": "B12",
           "coordinates": {
             "lat": 35.6827081,
             "lng": 139.7740445
@@ -6683,7 +6473,7 @@
         },
         {
           "id": "osm-node-6477830186",
-          "name": "日本橋 (東京メトロ東西線)",
+          "name": "C1",
           "coordinates": {
             "lat": 35.6825109,
             "lng": 139.7743553
@@ -6732,15 +6522,6 @@
           "coordinates": {
             "lat": 35.6809966,
             "lng": 139.7779901
-          },
-          "accessibility": []
-        },
-        {
-          "id": "osm-node-14381403653",
-          "name": "茅場町駅",
-          "coordinates": {
-            "lat": 35.6808846,
-            "lng": 139.7782484
           },
           "accessibility": []
         },
@@ -7052,26 +6833,8 @@
       "wikidata": "Q126762",
       "entrances": [
         {
-          "id": "osm-node-14382612887",
-          "name": "葛西駅",
-          "coordinates": {
-            "lat": 35.66376,
-            "lng": 139.87284
-          },
-          "accessibility": []
-        },
-        {
-          "id": "osm-node-14382616798",
-          "name": "葛西駅",
-          "coordinates": {
-            "lat": 35.6635206,
-            "lng": 139.87284
-          },
-          "accessibility": []
-        },
-        {
           "id": "osm-node-6182439908",
-          "name": "Exit 西口",
+          "name": "Entrance",
           "coordinates": {
             "lat": 35.6636508,
             "lng": 139.8721218
@@ -7080,7 +6843,7 @@
         },
         {
           "id": "osm-node-6182469360",
-          "name": "Exit 中央口",
+          "name": "Entrance",
           "coordinates": {
             "lat": 35.6635975,
             "lng": 139.8728131
@@ -7094,26 +6857,8 @@
       "wikidata": "Q1077988",
       "entrances": [
         {
-          "id": "osm-node-14382600132",
-          "name": "浦安駅",
-          "coordinates": {
-            "lat": 35.66609,
-            "lng": 139.89326
-          },
-          "accessibility": []
-        },
-        {
-          "id": "osm-node-14382642501",
-          "name": "浦安駅",
-          "coordinates": {
-            "lat": 35.66568,
-            "lng": 139.8928
-          },
-          "accessibility": []
-        },
-        {
           "id": "osm-node-7600580143",
-          "name": "Exit 南口",
+          "name": "Entrance",
           "coordinates": {
             "lat": 35.6657363,
             "lng": 139.8930596
@@ -7122,7 +6867,7 @@
         },
         {
           "id": "osm-node-7600580144",
-          "name": "Exit 北口",
+          "name": "Entrance",
           "coordinates": {
             "lat": 35.6659602,
             "lng": 139.8929591
@@ -7143,24 +6888,6 @@
             "lng": 139.9017349
           },
           "accessibility": []
-        },
-        {
-          "id": "osm-node-14382615849",
-          "name": "南行徳駅",
-          "coordinates": {
-            "lat": 35.6728148,
-            "lng": 139.9021705
-          },
-          "accessibility": []
-        },
-        {
-          "id": "osm-node-14382624711",
-          "name": "南行徳駅",
-          "coordinates": {
-            "lat": 35.6726503,
-            "lng": 139.9023861
-          },
-          "accessibility": []
         }
       ]
     },
@@ -7168,24 +6895,6 @@
       "osmId": "node/1923746849",
       "wikidata": "Q128806",
       "entrances": [
-        {
-          "id": "osm-node-14382558448",
-          "name": "行徳駅",
-          "coordinates": {
-            "lat": 35.68302,
-            "lng": 139.91445
-          },
-          "accessibility": []
-        },
-        {
-          "id": "osm-node-14382575620",
-          "name": "行徳駅",
-          "coordinates": {
-            "lat": 35.68236,
-            "lng": 139.91446
-          },
-          "accessibility": []
-        },
         {
           "id": "osm-node-6367931742",
           "name": "Entrance",
@@ -7212,28 +6921,10 @@
       "entrances": [
         {
           "id": "osm-node-11115854687",
-          "name": "Exit 北口",
+          "name": "Entrance",
           "coordinates": {
             "lat": 35.6914481,
             "lng": 139.9250008
-          },
-          "accessibility": []
-        },
-        {
-          "id": "osm-node-14382572354",
-          "name": "妙典駅",
-          "coordinates": {
-            "lat": 35.6918,
-            "lng": 139.9261
-          },
-          "accessibility": []
-        },
-        {
-          "id": "osm-node-14382619475",
-          "name": "妙典駅",
-          "coordinates": {
-            "lat": 35.69078,
-            "lng": 139.92495
           },
           "accessibility": []
         }
@@ -7244,26 +6935,8 @@
       "wikidata": "Q128808",
       "entrances": [
         {
-          "id": "osm-node-14382628309",
-          "name": "原木中山駅",
-          "coordinates": {
-            "lat": 35.703,
-            "lng": 139.94122
-          },
-          "accessibility": []
-        },
-        {
-          "id": "osm-node-14382632675",
-          "name": "原木中山駅",
-          "coordinates": {
-            "lat": 35.7029,
-            "lng": 139.94139
-          },
-          "accessibility": []
-        },
-        {
           "id": "osm-node-6182417009",
-          "name": "Exit 東口",
+          "name": "Entrance",
           "coordinates": {
             "lat": 35.7034131,
             "lng": 139.9419418
@@ -7272,7 +6945,7 @@
         },
         {
           "id": "osm-node-6182417014",
-          "name": "Exit 西口",
+          "name": "Entrance",
           "coordinates": {
             "lat": 35.7026673,
             "lng": 139.9411512
@@ -7287,38 +6960,20 @@
       "features": ["accessible", "elevator"],
       "entrances": [
         {
-          "id": "osm-node-14097666038",
-          "name": "Elevator",
+          "id": "osm-node-4012895180",
+          "name": "西船橋",
           "coordinates": {
-            "lat": 35.7071281,
-            "lng": 139.9595618
-          },
-          "accessibility": ["elevator"]
-        },
-        {
-          "id": "osm-node-14097666041",
-          "name": "Elevator",
-          "coordinates": {
-            "lat": 35.7071957,
-            "lng": 139.9594101
-          },
-          "accessibility": ["elevator"]
-        },
-        {
-          "id": "osm-node-14097666063",
-          "name": "南口",
-          "coordinates": {
-            "lat": 35.7071977,
-            "lng": 139.9586471
+            "lat": 35.7080119,
+            "lng": 139.9593327
           },
           "accessibility": []
         },
         {
-          "id": "osm-node-14097666085",
-          "name": "北口",
+          "id": "osm-node-6182425259",
+          "name": "西船橋",
           "coordinates": {
-            "lat": 35.7078719,
-            "lng": 139.9591999
+            "lat": 35.7071236,
+            "lng": 139.9588541
           },
           "accessibility": []
         },
@@ -7344,8 +6999,8 @@
           "id": "osm-node-9889428224",
           "name": "Entrance",
           "coordinates": {
-            "lat": 35.7070683,
-            "lng": 139.9589384
+            "lat": 35.7071148,
+            "lng": 139.9588731
           },
           "accessibility": []
         }
@@ -7357,17 +7012,8 @@
       "features": ["accessible"],
       "entrances": [
         {
-          "id": "osm-node-14382491835",
-          "name": "代々木上原駅",
-          "coordinates": {
-            "lat": 35.66988,
-            "lng": 139.6821
-          },
-          "accessibility": []
-        },
-        {
           "id": "osm-node-6283628689",
-          "name": "Exit 南口2",
+          "name": "Exit 2",
           "coordinates": {
             "lat": 35.6695593,
             "lng": 139.6812335
@@ -7377,7 +7023,7 @@
         },
         {
           "id": "osm-node-6283628692",
-          "name": "Exit 北口2",
+          "name": "Exit 2",
           "coordinates": {
             "lat": 35.6698009,
             "lng": 139.6810845
@@ -7387,7 +7033,7 @@
         },
         {
           "id": "osm-node-6283635947",
-          "name": "Exit 北口1",
+          "name": "Exit 1",
           "coordinates": {
             "lat": 35.6695152,
             "lng": 139.680518
@@ -7397,7 +7043,7 @@
         },
         {
           "id": "osm-node-6283635948",
-          "name": "Exit 南口1",
+          "name": "Exit 1",
           "coordinates": {
             "lat": 35.6692859,
             "lng": 139.6806748
@@ -7407,7 +7053,7 @@
         },
         {
           "id": "osm-node-6284318362",
-          "name": "Exit 西口",
+          "name": "Entrance",
           "coordinates": {
             "lat": 35.6690103,
             "lng": 139.67958
@@ -7883,15 +7529,6 @@
           "accessibility": []
         },
         {
-          "id": "osm-node-14384133233",
-          "name": "Exit 5b",
-          "coordinates": {
-            "lat": 35.6808951,
-            "lng": 139.7624983
-          },
-          "accessibility": []
-        },
-        {
           "id": "osm-node-2571379259",
           "name": "大手町 D2",
           "coordinates": {
@@ -7980,15 +7617,6 @@
           },
           "accessibility": [],
           "wheelchair": false
-        },
-        {
-          "id": "osm-node-7177551941",
-          "name": "東京駅",
-          "coordinates": {
-            "lat": 35.6787463,
-            "lng": 139.7634453
-          },
-          "accessibility": []
         },
         {
           "id": "osm-node-9651932917",
@@ -8585,8 +8213,7 @@
             "lat": 35.7503338,
             "lng": 139.8044278
           },
-          "accessibility": [],
-          "wheelchair": false
+          "accessibility": []
         },
         {
           "id": "osm-node-5614541172",
@@ -8719,50 +8346,14 @@
     "kita-ayase": {
       "osmId": "node/7786715952",
       "wikidata": "Q1040951",
-      "features": ["accessible", "elevator"],
+      "features": ["accessible"],
       "entrances": [
         {
-          "id": "osm-node-14314893668",
-          "name": "Exit 1",
-          "coordinates": {
-            "lat": 35.7776071,
-            "lng": 139.8320713
-          },
-          "accessibility": ["elevator"]
-        },
-        {
-          "id": "osm-node-14314893681",
-          "name": "Exit 3",
-          "coordinates": {
-            "lat": 35.7768051,
-            "lng": 139.8321363
-          },
-          "accessibility": []
-        },
-        {
-          "id": "osm-node-14382474662",
-          "name": "北綾瀬駅",
-          "coordinates": {
-            "lat": 35.7754998,
-            "lng": 139.8319367
-          },
-          "accessibility": []
-        },
-        {
-          "id": "osm-node-14382497808",
-          "name": "北綾瀬駅",
-          "coordinates": {
-            "lat": 35.77705,
-            "lng": 139.8318
-          },
-          "accessibility": []
-        },
-        {
           "id": "osm-node-2176856081",
-          "name": "Exit 2",
+          "name": "Entrance",
           "coordinates": {
-            "lat": 35.7773016,
-            "lng": 139.8321525
+            "lat": 35.777256,
+            "lng": 139.8320694
           },
           "accessibility": []
         }
@@ -8775,7 +8366,7 @@
       "entrances": [
         {
           "id": "osm-node-6545201659",
-          "name": "Exit 南口",
+          "name": "Entrance",
           "coordinates": {
             "lat": 35.7882268,
             "lng": 139.6121788
@@ -8784,7 +8375,7 @@
         },
         {
           "id": "osm-node-6545201660",
-          "name": "Exit 北口",
+          "name": "Entrance",
           "coordinates": {
             "lat": 35.7887241,
             "lng": 139.6125656
@@ -8988,8 +8579,7 @@
             "lat": 35.7429301,
             "lng": 139.6806569
           },
-          "accessibility": ["elevator"],
-          "wheelchair": true
+          "accessibility": ["elevator"]
         },
         {
           "id": "osm-node-12553160322",
@@ -8998,8 +8588,7 @@
             "lat": 35.7428116,
             "lng": 139.6805739
           },
-          "accessibility": ["elevator"],
-          "wheelchair": true
+          "accessibility": ["elevator"]
         },
         {
           "id": "osm-node-3274562418",
@@ -9044,15 +8633,6 @@
       "wikidata": "Q128304",
       "features": ["accessible"],
       "entrances": [
-        {
-          "id": "osm-node-14382509433",
-          "name": "千川駅",
-          "coordinates": {
-            "lat": 35.7388,
-            "lng": 139.689
-          },
-          "accessibility": []
-        },
         {
           "id": "osm-node-6138494899",
           "name": "千川駅 3",
@@ -9180,15 +8760,6 @@
           "accessibility": []
         },
         {
-          "id": "osm-node-14381391013",
-          "name": "池袋駅",
-          "coordinates": {
-            "lat": 35.72955,
-            "lng": 139.7121001
-          },
-          "accessibility": []
-        },
-        {
           "id": "osm-node-6225439845",
           "name": "Entrance",
           "coordinates": {
@@ -9254,7 +8825,7 @@
         },
         {
           "id": "osm-node-9944745125",
-          "name": "Exit 4",
+          "name": "Entrance",
           "coordinates": {
             "lat": 35.729617,
             "lng": 139.7100217
@@ -9336,7 +8907,7 @@
         },
         {
           "id": "osm-node-6277450056",
-          "name": "Exit 4",
+          "name": "Exit 2",
           "coordinates": {
             "lat": 35.7252117,
             "lng": 139.7198567
@@ -9369,15 +8940,6 @@
       "wikidata": "Q331941",
       "features": ["accessible"],
       "entrances": [
-        {
-          "id": "osm-node-14381389932",
-          "name": "護国寺",
-          "coordinates": {
-            "lat": 35.72015,
-            "lng": 139.72662
-          },
-          "accessibility": []
-        },
         {
           "id": "osm-node-3761141260",
           "name": "護国寺",
@@ -9529,7 +9091,7 @@
       "entrances": [
         {
           "id": "osm-node-1529100472",
-          "name": "Exit A2",
+          "name": "Entrance",
           "coordinates": {
             "lat": 35.6912006,
             "lng": 139.7371082
@@ -9602,7 +9164,7 @@
         },
         {
           "id": "osm-node-3841839217",
-          "name": "Exit A1",
+          "name": "Elevator",
           "coordinates": {
             "lat": 35.6913457,
             "lng": 139.7365392
@@ -9706,8 +9268,8 @@
           "id": "osm-node-2477487735",
           "name": "永田町駅3番出口",
           "coordinates": {
-            "lat": 35.6787639,
-            "lng": 139.7407595
+            "lat": 35.678767,
+            "lng": 139.740792
           },
           "accessibility": [],
           "wheelchair": false
@@ -9743,8 +9305,8 @@
           "id": "osm-node-3949450512",
           "name": "桜田門",
           "coordinates": {
-            "lat": 35.6773792,
-            "lng": 139.7502426
+            "lat": 35.6773767,
+            "lng": 139.7502403
           },
           "accessibility": []
         },
@@ -9762,8 +9324,8 @@
           "id": "osm-node-413481709",
           "name": "桜田門駅",
           "coordinates": {
-            "lat": 35.6770768,
-            "lng": 139.752866
+            "lat": 35.6772152,
+            "lng": 139.7528982
           },
           "accessibility": [],
           "wheelchair": true
@@ -9772,8 +9334,8 @@
           "id": "osm-node-6192655113",
           "name": "桜田門駅",
           "coordinates": {
-            "lat": 35.6767901,
-            "lng": 139.750284
+            "lat": 35.676806,
+            "lng": 139.7503507
           },
           "accessibility": [],
           "wheelchair": false
@@ -9852,8 +9414,8 @@
           "id": "osm-node-1992017331",
           "name": "有楽町駅",
           "coordinates": {
-            "lat": 35.6752026,
-            "lng": 139.7640347
+            "lat": 35.6752131,
+            "lng": 139.7640415
           },
           "accessibility": [],
           "wheelchair": false
@@ -10377,15 +9939,6 @@
           "wheelchair": false
         },
         {
-          "id": "osm-node-13251099188",
-          "name": "豊洲駅",
-          "coordinates": {
-            "lat": 35.6554842,
-            "lng": 139.7953356
-          },
-          "accessibility": []
-        },
-        {
           "id": "osm-node-2672580551",
           "name": "豊洲駅",
           "coordinates": {
@@ -10556,15 +10109,6 @@
             "lng": 139.7000936
           },
           "accessibility": ["elevator"]
-        },
-        {
-          "id": "osm-node-14381391003",
-          "name": "渋谷駅",
-          "coordinates": {
-            "lat": 35.659525,
-            "lng": 139.699078
-          },
-          "accessibility": []
         },
         {
           "id": "osm-node-1558819055",
@@ -11146,7 +10690,7 @@
       "entrances": [
         {
           "id": "osm-node-13272414176",
-          "name": "Exit C2c",
+          "name": "大手町 C2c",
           "coordinates": {
             "lat": 35.688102,
             "lng": 139.7643359
@@ -11195,7 +10739,7 @@
         },
         {
           "id": "osm-node-2484582781",
-          "name": "Exit C5",
+          "name": "大手町 C5",
           "coordinates": {
             "lat": 35.6873092,
             "lng": 139.7623023
@@ -11215,7 +10759,7 @@
         },
         {
           "id": "osm-node-2484605260",
-          "name": "Exit C2b",
+          "name": "大手町 C2b",
           "coordinates": {
             "lat": 35.6885525,
             "lng": 139.7638104
@@ -11646,7 +11190,7 @@
       "entrances": [
         {
           "id": "osm-node-13503671782",
-          "name": "Exit B3",
+          "name": "Entrance",
           "coordinates": {
             "lat": 35.7103981,
             "lng": 139.8132846
@@ -11694,8 +11238,8 @@
           "id": "osm-node-7487289890",
           "name": "Entrance",
           "coordinates": {
-            "lat": 35.710523,
-            "lng": 139.8127077
+            "lat": 35.7105311,
+            "lng": 139.8126896
           },
           "accessibility": []
         }
@@ -11872,8 +11416,7 @@
             "lat": 35.6562021,
             "lng": 139.7366985
           },
-          "accessibility": [],
-          "wheelchair": false
+          "accessibility": []
         },
         {
           "id": "osm-node-1145077261",
@@ -12285,15 +11828,6 @@
           "accessibility": []
         },
         {
-          "id": "osm-node-14381645278",
-          "name": "春日",
-          "coordinates": {
-            "lat": 35.7087,
-            "lng": 139.7523
-          },
-          "accessibility": []
-        },
-        {
           "id": "osm-node-3762107935",
           "name": "後楽園",
           "coordinates": {
@@ -12697,7 +12231,7 @@
         },
         {
           "id": "osm-node-3790911648",
-          "name": "Exit 1",
+          "name": "Entrance",
           "coordinates": {
             "lat": 35.7647583,
             "lng": 139.7356752
@@ -12707,7 +12241,7 @@
         },
         {
           "id": "osm-node-3790911649",
-          "name": "エレベーター口",
+          "name": "Entrance",
           "coordinates": {
             "lat": 35.7652234,
             "lng": 139.7355454
@@ -12724,7 +12258,7 @@
       "entrances": [
         {
           "id": "osm-node-7487492184",
-          "name": "Exit 1",
+          "name": "Entrance",
           "coordinates": {
             "lat": 35.7779015,
             "lng": 139.7323785
@@ -12734,7 +12268,7 @@
         },
         {
           "id": "osm-node-7487581686",
-          "name": "Exit 2",
+          "name": "Entrance",
           "coordinates": {
             "lat": 35.778689,
             "lng": 139.7322838
@@ -12926,47 +12460,8 @@
     "higashi-shinjuku": {
       "osmId": "node/1951953898",
       "wikidata": "Q112503",
-      "features": ["accessible", "elevator"],
+      "features": ["accessible"],
       "entrances": [
-        {
-          "id": "osm-node-14289386226",
-          "name": "B3出口",
-          "coordinates": {
-            "lat": 35.7007533,
-            "lng": 139.7082791
-          },
-          "accessibility": ["elevator"]
-        },
-        {
-          "id": "osm-node-14289398865",
-          "name": "Elevator",
-          "coordinates": {
-            "lat": 35.6994206,
-            "lng": 139.7077834
-          },
-          "accessibility": ["elevator"],
-          "wheelchair": true
-        },
-        {
-          "id": "osm-node-14289583497",
-          "name": "Elevator",
-          "coordinates": {
-            "lat": 35.6989921,
-            "lng": 139.7077403
-          },
-          "accessibility": ["elevator"],
-          "wheelchair": true
-        },
-        {
-          "id": "osm-node-14289583498",
-          "name": "B2出口",
-          "coordinates": {
-            "lat": 35.6988852,
-            "lng": 139.7079608
-          },
-          "accessibility": ["elevator"],
-          "wheelchair": true
-        },
         {
           "id": "osm-node-1582740009",
           "name": "A2",
@@ -13033,15 +12528,6 @@
       "osmId": "node/5408169522",
       "features": ["accessible", "elevator"],
       "entrances": [
-        {
-          "id": "osm-node-14381391116",
-          "name": "新宿三丁目駅",
-          "coordinates": {
-            "lat": 35.691288,
-            "lng": 139.705539
-          },
-          "accessibility": []
-        },
         {
           "id": "osm-node-1658611572",
           "name": "メトロプロムナードC8",
@@ -13327,8 +12813,7 @@
             "lat": 35.6599502,
             "lng": 139.702463
           },
-          "accessibility": [],
-          "wheelchair": false
+          "accessibility": []
         },
         {
           "id": "osm-node-3608610193",
